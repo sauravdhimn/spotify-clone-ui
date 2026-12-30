@@ -15,7 +15,7 @@ A Spotify-inspired dark-themed music player web interface built from scratch usi
 ## How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/spotify-clone-ui.git
+   git clone https://github.com/sauravdhimn/spotify-clone-ui.git
    ```
 2. Open `index.html` directly in any web browser.
 
